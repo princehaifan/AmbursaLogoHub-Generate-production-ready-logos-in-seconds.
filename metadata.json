@@ -1,0 +1,5 @@
+{
+  "name": "AmbursaLogoHub",
+  "description": "An AI-powered application that converts a product name and description into multiple flat-logo prompt variants, allowing users to generate raster previews and production-ready SVGs for rapid branding and design iteration.",
+  "requestFramePermissions": []
+}
